@@ -13,7 +13,7 @@
 <br />
 <br />
 
-I am a Computer Scientist from Russia, passionate about Software Developing, Computer Vision and Deep Learning. I am keen on AI in the field of medicine, physics, robotics and financial market.
+I am a AI engineer and researcher, passionate about Software Developing, Computer Vision and Deep Learning. I am keen on AI in the field of medicine, physics, robotics and financial market.
 Here are some bullets about me:
 - 🎓 I graduated from ETH Zurich with a Master's degree in Computational Science and Engineering. During my master I managed to publish once and patent my master thesis
 - 🎓 I graduated with honours from Moscow Institute of Physics and Technology with a Bachelor's degree in Electrical Engineering and Computer Science.
